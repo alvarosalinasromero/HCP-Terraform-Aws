@@ -2,12 +2,10 @@ terraform {
     cloud {
         organization = "alvaro-project"
         hostname = "app.terraform.io"
-
         workspaces {
-            name = "aws"
+            name = "HCP-Terraform-Aws"
         }
     }
-    required_version = ">= 1.10.0"
     required_providers {
         aws = {
         source = "hashicorp/aws"
