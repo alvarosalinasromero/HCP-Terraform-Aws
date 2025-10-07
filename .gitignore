@@ -1,0 +1,20 @@
+# Ignore file logs
+*.terraform
+# Terraform state and plan files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+*shared.tfvars
+.token
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files that might contain secrets
+*.tfvars
+*.tfvars.json
+
+# Ignore credential files
+azure.txt
+aws.txt
